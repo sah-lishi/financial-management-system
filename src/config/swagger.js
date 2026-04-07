@@ -10,6 +10,10 @@ const options = {
         },
         servers: [
             {
+                url: "https://financial-management-system-o7e8.onrender.com/api/v1",
+                description: "Production server",
+            },
+            {
                 url: "http://localhost:8000/api/v1",
                 description: "Development server",
             }
